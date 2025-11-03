@@ -1,0 +1,14 @@
+/*C4*/SET SCHEMA PUBLIC
+DISCONNECT
+/*C5*/SET SCHEMA PUBLIC
+alter table Producto add column fotos varchar(32)
+alter table Producto add column observaciones varchar(255)
+alter table Producto add column precio numeric(19,2)
+alter table Producto add column categoria_oid varchar(32)
+alter table Producto add constraint FKc81rcy0vfdn5ewnap5scabhd3 foreign key (categoria_oid) references Categoria
+DELETE FROM CATEGORIA WHERE OID='8aa1d2099a4bc426019a4bc584740000'
+COMMIT
+DELETE FROM CATEGORIA WHERE OID='8aa1d2099a4bc426019a4bc5f5cd0001'
+COMMIT
+DELETE FROM CATEGORIA WHERE OID='8aa1d2099a4bc426019a4bc6145f0002'
+COMMIT
